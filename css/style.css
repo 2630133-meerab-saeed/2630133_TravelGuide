@@ -1,0 +1,474 @@
+/* ==========================================================================
+   Theme Colours: Terracotta Clay #A8432A | Sandstone Parchment #FAF6F0 | Museum Gold #C59B27
+   ========================================================================== */
+
+/* 1. Universal Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Body Styling (Units: px, rem) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px; /* px unit: base text size */
+    line-height: 1.7;
+    background-color: #FAF6F0; /* HEX colour: Warm Sandstone */
+    color: #262220;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 1.2rem; /* rem unit: outer breathing room */
+}
+
+/* 3. Grouped Headings & Typography (Unit: em) */
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #262220;
+    margin-bottom: 0.6rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+h2 {
+    font-size: 1.65rem;
+    color: #A8432A;
+    border-bottom: 2px solid #C59B27;
+    padding-bottom: 6px;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.25em; /* em unit: scales with parent */
+    color: #A8432A;
+}
+
+/* 4. ID Selector for Site Title */
+#site-title {
+    color: #FFFFFF;
+    margin-bottom: 4px;
+}
+
+/* Luxury Header & Navigation */
+header {
+    background: linear-gradient(135deg, #A8432A, #7D2E1B);
+    color: #FFFFFF;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 2.5rem; /* Banner aur header ke darmiyan zyada faasla */
+    border-bottom: 4px solid #C59B27;
+    box-shadow: 0 6px 18px rgba(38, 34, 32, 0.15); /* rgba colour */
+}
+
+.tagline {
+    font-style: italic;
+    color: #F4E6D8;
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+}
+
+/* 6. Descendant Selector #1: Navigation Links */
+header nav a {
+    display: inline-block;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 18px;
+    margin: 0 6px;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+/* 7. Pseudo-class: a:hover & Active Menu */
+header nav a:hover,
+header nav a.active {
+    background-color: #C59B27;
+    color: #262220;
+    border-color: #C59B27;
+}
+
+a {
+    color: #A8432A;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #C59B27;
+    text-decoration: underline;
+}
+
+/* Hero Image Banner */
+.hero-banner {
+    background-color: #FFFFFF;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #E2D5C5;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.hero-banner figcaption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #5C534E;
+    font-size: 0.95rem;
+}
+
+/* 13. Responsive Images (Unit: %) */
+img {
+    max-width: 100%; /* % unit: prevents image overflow */
+    height: auto;
+    display: block;
+}
+
+.rounded-img {
+    border-radius: 8px;
+    width: 100%;
+    height: auto; /* Tasveer kahin se nahi kategi aur poori dikhegi */
+}
+
+.table-icon {
+    display: inline-block;
+    width: 22px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+/* 10. Flexbox Page Layout */
+.wrapper {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+main {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+    background-color: #F2E8DC;
+    padding: 1.4rem;
+    border-radius: 12px;
+    border-top: 4px solid #A8432A;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* 6. Descendant Selector #2: Quick Facts Definition List */
+aside dt {
+    font-weight: bold;
+    color: #A8432A;
+    margin-top: 12px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+aside dd {
+    margin-left: 0;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #D1C2B2;
+    color: #262220;
+}
+
+/* Content Sections & Lists */
+.content-box {
+    background-color: #FFFFFF;
+    padding: 1.6rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #EAE0D5;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.tips-list {
+    padding-left: 1.5rem;
+}
+
+.tips-list li {
+    margin-bottom: 8px;
+}
+
+.tips-list ul {
+    padding-left: 1.5rem;
+    margin-top: 6px;
+    list-style-type: circle;
+}
+
+/* Interactive FAQ (<details>) */
+details {
+    background-color: #FAF6F0;
+    border: 1px solid #E2D5C5;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+}
+
+summary {
+    font-weight: bold;
+    color: #A8432A;
+    cursor: pointer;
+}
+
+details p {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid #E2D5C5;
+}
+
+/* 5. Attraction Cards (.card class) */
+.cards-grid {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 220px;
+    background-color: #FAF6F0;
+    padding: 14px;
+    border: 1px solid #DFD1C1;
+    border-radius: 10px;
+    margin: 4px 0;
+    box-shadow: 0 4px 10px rgba(168, 67, 42, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card img {
+    border-radius: 6px;
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* 8. Luxury Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+}
+
+caption {
+    font-weight: bold;
+    font-style: italic;
+    color: #5C534E;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px 14px;
+    border: 1px solid #DFD1C1;
+    text-align: left;
+}
+
+thead th {
+    background-color: #A8432A;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+tbody th {
+    background-color: #F7EFE6;
+    color: #262220;
+}
+
+tfoot td {
+    background-color: #F2E8DC;
+    color: #A8432A;
+}
+
+.holiday-note {
+    text-align: center;
+    background-color: #FDF3E7;
+    color: #A8432A;
+}
+
+/* 7. Pseudo-class: Striped Table Rows */
+tbody tr:nth-child(even) {
+    background-color: #FAF6F0;
+}
+
+/* 9. Form Design (plan.html) */
+fieldset {
+    border: 1px solid #D8C7B4;
+    border-radius: 10px;
+    padding: 1.4rem;
+    margin-bottom: 1.5rem;
+    background-color: #FAF6F0;
+}
+
+legend {
+    font-family: Georgia, serif;
+    font-weight: bold;
+    color: #A8432A;
+    padding: 0 10px;
+    font-size: 1.15rem;
+}
+
+.trip-form label {
+    display: block;
+    font-weight: 600;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    color: #262220;
+}
+
+.group-label {
+    font-weight: 600;
+    margin-top: 14px;
+    margin-bottom: 6px;
+}
+
+.inline-options label,
+.agreement-box label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 16px;
+    margin-top: 4px;
+}
+
+.agreement-box {
+    margin-top: 16px;
+    padding-top: 10px;
+    border-top: 1px dashed #D8C7B4;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[list],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #CBBBA8;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #FFFFFF;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #A8432A;
+}
+
+/* 7. Pseudo-class: Input Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #C59B27;
+    outline: none;
+    box-shadow: 0 0 6px rgba(197, 155, 39, 0.4);
+}
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"] {
+    background-color: #A8432A;
+    color: #FFFFFF;
+}
+
+button[type="submit"]:hover {
+    background-color: #C59B27;
+    color: #262220;
+}
+
+button[type="reset"] {
+    background-color: #E2D5C5;
+    color: #262220;
+}
+
+button[type="reset"]:hover {
+    background-color: #CBBBA8;
+}
+
+/* Footer */
+footer {
+    background-color: #262220;
+    color: #E2D5C5;
+    text-align: center;
+    padding: 1.6rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #C59B27;
+    font-weight: bold;
+    margin: 0 8px;
+}
+
+footer address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+footer address a {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* 14. Media Query for Mobile Screens (up to 700px) */
+@media (max-width: 700px) {
+    .wrapper {
+        flex-direction: column;
+    }
+
+    header nav a {
+        display: block;
+        margin: 8px auto;
+        width: 80%;
+    }
+}
+
+/* 15. Specificity Proof (3 conflicting rules on one element) */
+footer address {
+    color: #999999; /* Element selector (lowest specificity: 0,0,2) */
+}
+
+.footer-credit {
+    color: #C59B27; /* Class selector (medium specificity: 0,1,0) */
+}
+
+#site-title {
+    color: #FFFFFF; /* ID selector (highest specificity: 1,0,0) */
+}
+/* Note: If applied to the same element, the ID selector (#id) always wins over class (.class) and element (tag) selectors because an ID has the highest specificity weight (100 vs 10 vs 1). */
